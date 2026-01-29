@@ -24,6 +24,10 @@ A small, dark-themed mini game arcade built with React and Tailwind CSS. This ap
 - `/games/find-number`
 - `/games/sudoku`
 
+## Live Demo
+
+- https://game-yard-amber.vercel.app/
+
 ## Tech Stack
 
 - React
