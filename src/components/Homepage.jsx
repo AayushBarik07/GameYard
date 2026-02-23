@@ -33,6 +33,14 @@ const games = [
     color: 'from-purple-400 to-pink-500',
     icon: '🧩',
   },
+  {
+    name: 'Word Search',
+    slug: '/games/word-search',
+    detail: 'Hunt hidden words across the grid, one letter at a time.',
+    status: 'active',
+    color: 'from-teal-400 to-indigo-500',
+    icon: '🔍',
+  },
 ]
 
 const Homepage = () => {
